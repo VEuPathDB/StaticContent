@@ -37,7 +37,7 @@ table {
 }
 /*
 table, th, td {
-  border: 1px solid black;s
+  border: 1px solid black;
   padding: 0.5em;
 }
 */
@@ -123,20 +123,20 @@ div.instructor-table {
 
 
   <div class="centered-title">
-     <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here</a> by Friday, December 4, 2026. Once registration closes, participants will receive an email with zoom details.</h4>
+     <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here</a> by Friday, December 4, 2025. Once registration closes, participants will receive an email with zoom details.</h4>
      <h4>Workshop times: 10 AM - 1 PM (EST) daily- <a href="https://dateful.com/time-zone-converter" target="_blank">https://dateful.com/time-zone-converter</a></h4>
-     <!--<h4>Registration for this workshop is closed. If you missed the registration deadline, please stay tuned for more virtual workshops coming soon. Materials from this workshop will be available to the VEuPathDB community for asynchronous learning after the workshop ends.</h4>>-->
-      <!--<h4>All materials from this workshop are now available to the VEuPathDB community for asynchronous learning. Please see the right-most column of the <a href="#Schedule">schedule</a> below for links to PDF exercises and lecture recordings.</h4>>-->
+     <!--<h4>Registration for this workshop is closed. If you missed the registration deadline, please stay tuned for more virtual workshops coming soon. Materials from this workshop will be available to the VEuPathDB community for asynchronous learning after the workshop ends.</h4>-->
+      <!--<h4>All materials from this workshop are now available to the VEuPathDB community for asynchronous learning. Please see the right-most column of the <a href="#Schedule">schedule</a> below for links to PDF exercises and lecture recordings.</h4>-->
       <img style="width: 60em; margin-top: 0.5em; display: block; margin-left: auto; margin-right: auto; border:1px solid #000000" src="{{ "/assets/images/workshops/workshop_2026.png" | absolute_url }}" alt="2026VEuPathDBworkshop"/>
   </div>
 
 
 <div class="contents">
 
-  <div class="anchor"><a name="VEuPathDB-Virtual-2026"></a></div>
+  <div class="anchor"><a name="FungiDB-ACE-2023"></a></div>
   <div class="workshop">
   
-  <p><h2>About the workshop</h2></p>
+  <h2>About the workshop</h2>
   <p>In this workshop, instructors will introduce and demonstrate the powerful tools and features of VEuPathDB to support hypothesis-driven research. Brief lectures will lead into hands-on exercises conducted through informal Zoom sessions that encourage discussion and interaction. The goal is for participants to gain a clear understanding of the extensive data available, and learn how to navigate and utilize VEuPathDB resources for data mining, exploration, and analysis. VEuPathDB workshop exercises are easily transferable across all component sites, including AmoebaDB, CryptoDB, FungiDB, GiardiaDB, HostDB, MicrosporidiaDB, PiroplasmaDB, PlasmoDB, ToxoDB, TrichDB, TriTrypDB, and VectorBase. If you have any further questions about the workshop content, please <a href="https://veupathdb.org/veupathdb/app/contact-us">contact us</a>.</p>
 
   <p>Expected learning objectives:</p>
@@ -231,47 +231,46 @@ div.instructor-table {
             <th class="recording">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
-        <tbody>         
+        <tbody>
           <tr>
-            <td>10:00 - 10:10 AM <br></td>
-            <td>Welcome & Workshop Overview</td>
+            <td>10:00 - 10:10 AM</td>
+            <td>Welcome &amp; Workshop Overview</td>
             <td></td>
           </tr>
           <tr>
-            <td>10:10 - 10:45 AM<br></td>
+            <td>10:10 - 10:45 AM</td>
             <td>Lecture- Introduction to VEuPathDB resources</td>
             <td></td>
-          </tr>    
-         <tr>
-            <td>10:45 - 11:30 AM<br></td>
-            <td>Breakout session- Site Search and Gene Pages</td>
-            <td>
-              <a  target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}">Site Search Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Gene_Pages.pdf' | absolute_url}}">Gene Page Exercise</a>
-              <br><br>
-              </td>
-          </tr> 
-           <tr>
-            <td>11:30 - 11:50 AM<br></td>
-            <td>*** BREAK ***</td>
           </tr>
           <tr>
-            <td>11:50 AM - 12:05 PM<br></td>
+            <td>10:45 - 11:30 AM</td>
+            <td>Breakout session- Site Search and Gene Pages</td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}">Site Search Exercise</a><br>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Gene_Pages.pdf' | absolute_url}}">Gene Page Exercise</a>--></td>
+          </tr>
+          <tr>
+            <td>11:30 - 11:50 AM</td>
+            <td>*** BREAK ***</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>11:50 AM - 12:05 PM</td>
             <td>Introduction to search strategies</td>
             <td></td>
-          </tr>       
+          </tr>
           <tr>
-            <td>12:05 - 12:50 PM<br></td>
+            <td>12:05 - 12:50 PM</td>
             <td>Breakout session- Search strategies</td>
-           <td><a  target="_blank" href="{{'/documents/2025Virtual/Search_Strategies.pdf' | absolute_url}}">Search Strategies Exercise</a></td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Search_Strategies.pdf' | absolute_url}}">Search Strategies Exercise</a>--></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM<br></td>
+            <td>12:50 - 1:00 PM</td>
             <td>Summary of DAY 1</td>
+            <td></td>
           </tr>
           <tr>
-            <td>1:00 - 1:30 PM<br></td>
-            <td>Discussion, Q&A (optional)</td>
+            <td>1:00 - 1:30 PM</td>
+            <td>Discussion, Q&amp;A (optional)</td>
             <td></td>
           </tr>
         </tbody>
@@ -289,46 +288,46 @@ div.instructor-table {
             <th class="recording">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
-        <tbody>         
+        <tbody>
           <tr>
-            <td>10:00 - 10:10 AM<br></td>
+            <td>10:00 - 10:10 AM</td>
             <td>Introduction to the genome browser</td>
             <td></td>
           </tr>
           <tr>
-            <td>10:10 - 10:45 AM<br></td>
+            <td>10:10 - 10:45 AM</td>
             <td>Breakout session- Genome browser basics</td>
             <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Genome_browser_basics.pdf' | absolute_url}}">Genome Browser Basics Exercise</a>--></td>
           </tr>
           <tr>
-            <td>10:45 - 11:00 AM<br></td>
+            <td>10:45 - 11:00 AM</td>
             <td>Exploring gene models</td>
             <td></td>
           </tr>
           <tr>
-            <td>11:00 - 11:20 AM<br></td>
+            <td>11:00 - 11:20 AM</td>
             <td>*** BREAK ***</td>
-           <td><br>
-           <br></td>
+            <td></td>
           </tr>
           <tr>
-            <td>11:20 AM - 12:10 PM<br></td>
+            <td>11:20 AM - 12:10 PM</td>
             <td>Breakout session- Exploring gene models</td>
-            <td><br><a  target="_blank" href="{{'/documents/2025Virtual/Explore_gene_models.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a><br><br></td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Explore_gene_models.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a>--></td>
           </tr>
           <tr>
-            <td>12:10 - 12:50 PM<br></td>
+            <td>12:10 - 12:50 PM</td>
             <td>Downloading data from VEuPathDB</td>
             <td></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM<br></td>
+            <td>12:50 - 1:00 PM</td>
             <td>Summary of DAY 2</td>
             <td></td>
           </tr>
           <tr>
-            <td>1:00 - 1:30 PM<br></td>
+            <td>1:00 - 1:30 PM</td>
             <td>Optional discussion</td>
+            <td></td>
           </tr>
         </tbody>
       </table>
@@ -345,68 +344,67 @@ div.instructor-table {
           </tr>
         </thead>
         <tbody>
-           <tr>
-            <td>10:00 - 10:15 AM<br></td>
+          <tr>
+            <td>10:00 - 10:15 AM</td>
             <td>Introduction to Transcriptomics and Proteomics data</td>
             <td></td>
           </tr>
           <tr>
-            <td>10:15 - 10:45 AM<br></td>
+            <td>10:15 - 10:45 AM</td>
             <td>Breakout session- Transcriptomics, Proteomics, GO Enrichment</td>
-            <td><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics.pdf' | absolute_url}}">Transcriptomics Exercise</a><br>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics.pdf' | absolute_url}}">Transcriptomics Exercise</a><br>
               <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics.pdf' | absolute_url}}">Proteomics Exercise</a><br>
               <a  target="_blank" href="{{'/documents/2025Virtual/GO_Enrichment.pdf' | absolute_url}}">GO Enrichment Exercise</a><br><br>
               BONUS exercises:<br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_fungidb.pdf' | absolute_url}}">Transcriptomics- FungiDB</a><br> 
-              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_vectorbase.pdf' | absolute_url}}">Transcriptomics- VectorBase</a><br> 
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_fungidb.pdf' | absolute_url}}">Proteomics- FungiDB</a><br> 
+              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_fungidb.pdf' | absolute_url}}">Transcriptomics- FungiDB</a><br>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_vectorbase.pdf' | absolute_url}}">Transcriptomics- VectorBase</a><br>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_fungidb.pdf' | absolute_url}}">Proteomics- FungiDB</a><br>
               <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_plasmodb.pdf' | absolute_url}}">Proteomics- PlasmoDB</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_toxodb.pdf' | absolute_url}}">Proteomics- ToxoDB</a><br></td>
-          </tr>
-         <tr>
-            <td>10:45 - 10:55 AM<br></td>
-            <td>*** BREAK ***</td>
-          <td></td>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_toxodb.pdf' | absolute_url}}">Proteomics- ToxoDB</a>--></td>
           </tr>
           <tr>
-            <td>10:55 - 11:10 AM<br></td>
+            <td>10:45 - 10:55 AM</td>
+            <td>*** BREAK ***</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>10:55 - 11:10 AM</td>
             <td>Introduction to Single Cell RNAseq analysis (scRNA-Seq)</td>
             <td></td>
           </tr>
           <tr>
-            <td>11:10 - 11:35 AM<br></td>
+            <td>11:10 - 11:35 AM</td>
             <td>Breakout session- scRNA-Seq</td>
-            <td><br><a  target="_blank" href="{{'/documents/2025Virtual/scRNAseq.pdf' | absolute_url}}">Single-Cell RNA-seq Exercise</a><br></td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/scRNAseq.pdf' | absolute_url}}">Single-Cell RNA-seq Exercise</a>--></td>
           </tr>
           <tr>
-            <td>11:35 - 11:45 AM<br></td>
+            <td>11:35 - 11:45 AM</td>
             <td>*** BREAK ***</td>
-           <td></td>
-          </tr>
-          <tr>
-            <td>11:45 AM - 12:15 PM<br></td>
-            <td>Lecture- Orthology & Cross-species Functional Inference</td>
             <td></td>
           </tr>
           <tr>
-            <td>12:15 - 12:50 PM<br></td>
-            <td>Breakout session- Orthology</td>
-            <td><br><a  target="_blank" href="{{'/documents/2025Virtual/Orthology_OrthoMCL.pdf' | absolute_url}}">Orthology OrthoMCL exercise</a><br>
-            <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_phyletic.pdf' | absolute_url}}">Orthology Phyletic Patterns Exercise</a><br>
-            <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_complexSearch.pdf' | absolute_url}}">Orthology Complex Search Exercise (optional)</a><br></td>
+            <td>11:45 AM - 12:15 PM</td>
+            <td>Lecture- Orthology &amp; Cross-species Functional Inference</td>
+            <td></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM<br></td>
+            <td>12:15 - 12:50 PM</td>
+            <td>Breakout session- Orthology</td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Orthology_OrthoMCL.pdf' | absolute_url}}">Orthology OrthoMCL exercise</a><br>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_phyletic.pdf' | absolute_url}}">Orthology Phyletic Patterns Exercise</a><br>
+              <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_complexSearch.pdf' | absolute_url}}">Orthology Complex Search Exercise (optional)</a>--></td>
+          </tr>
+          <tr>
+            <td>12:50 - 1:00 PM</td>
             <td>Summary of DAY 3</td>
             <td></td>
           </tr>
           <tr>
-            <td>1:00 - 1:30 PM<br></td>
-            <td>Discussion, Q&A (optional)</td>
-           <td></td>
+            <td>1:00 - 1:30 PM</td>
+            <td>Discussion, Q&amp;A (optional)</td>
+            <td></td>
           </tr>
-          </tbody>
+        </tbody>
       </table>
       <br>
       <br>
@@ -421,51 +419,60 @@ div.instructor-table {
             <th class="recording">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
-        <tbody>         
+        <tbody>
           <tr>
-            <td>10:00 - 10:15 AM<br></td>
+            <td>10:00 - 10:10 AM</td>
+            <td>Welcome &amp; Workshop Overview</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>10:10 - 10:15 AM</td>
             <td>Introduction to User-Uploaded Datasets</td>
             <td></td>
-          </tr>    
-         <tr>
-            <td>10:15 - 10:50 AM<br></td>
-            <td>Breakout session- Uploading phenotype data</td>
-            <td>
-              <a  target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}">Site Search Exercise</a>
-            </td>
-          </tr> 
-           <tr>
-            <td>10:50 - 11:00 AM<br></td>
-            <td>*** BREAK ***</td>
           </tr>
           <tr>
-            <td>11:00 AM - 11:15 PM<br></td>
+            <td>10:15 - 10:50 AM</td>
+            <td>Breakout session- Uploading phenotype data</td>
+            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}">Site Search Exercise</a>--></td>
+          </tr>
+          <tr>
+            <td>10:50 - 11:00 AM</td>
+            <td>*** BREAK ***</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>11:00 - 11:15 AM</td>
             <td>Introduction to RNA-seq data upload</td>
             <td></td>
-          </tr>       
+          </tr>
           <tr>
-            <td>11:15 - 12:00 PM<br></td>
+            <td>11:15 AM - 12:00 PM</td>
             <td>Breakout session- Uploading RNA-seq raw counts data</td>
+            <td></td>
           </tr>
           <tr>
-            <td>12:00 - 12:10 PM<br></td>
+            <td>12:00 - 12:10 PM</td>
             <td>*** BREAK ***</td>
+            <td></td>
           </tr>
           <tr>
-            <td>12:10 - 12:40 PM<br></td>
+            <td>12:10 - 12:40 PM</td>
             <td>Breakout session- Exploring data tables</td>
+            <td></td>
           </tr>
           <tr>
-            <td>12:40 - 12:50 PM<br></td>
-            <td>Summary of day 4</td>
+            <td>12:40 - 12:50 PM</td>
+            <td>Summary of DAY 4</td>
+            <td></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM<br></td>
-            <td>Concluding remarks/td>
+            <td>12:50 - 1:00 PM</td>
+            <td>Concluding remarks</td>
+            <td></td>
           </tr>
           <tr>
-            <td>1:00 - 1:30 PM<br></td>
-            <td>Discussion, Q&A (optional)</td>
+            <td>1:00 - 1:30 PM</td>
+            <td>Discussion, Q&amp;A (optional)</td>
             <td></td>
           </tr>
         </tbody>
