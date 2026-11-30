@@ -220,7 +220,7 @@ div.instructor-table {
     <table class="hor-minimalist-a">
         <thead>
           <tr>
-            <th colspan="4" class="break"><b>Tuesday, 9 December 2025</b></th>
+            <th colspan="3" class="break"><b>Tuesday, 9 December 2025</b></th>
           </tr>
           <tr>
             <th class="time">Time (US Eastern)</th>
