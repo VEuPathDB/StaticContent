@@ -178,37 +178,37 @@ div.instructor-table {
       <tr>
         <td>Omar S. Harb, PhD</td>
         <td>University of Pennsylvania, USA</td>
-        <td>Room 1</td>
+        <td style="text-align: center;">Room 1</td>
       </tr>
       <tr>
         <td>David Roos, PhD</td>
         <td>University of Pennsylvania, USA</td>
-        <td>Room 2</td>
+        <td style="text-align: center;">Room 2</td>
       </tr>
       <tr>
         <td>Stuart Brown, PhD</td>
         <td>University of Pennsylvania, USA</td>
-        <td>Room 3</td>
+        <td style="text-align: center;">Room 3</td>
       </tr>
       <tr>
         <td>Ulrike Boehme, PhD</td>
         <td>University of Liverpool, UK</td>
-        <td>Room 4</td>
+        <td style="text-align: center;">Room 4</td>
       </tr>
       <tr>
         <td>Nupur Kittur, PhD</td>
         <td>University of Georgia, USA</td>
-        <td>Room 5</td>
+        <td style="text-align: center;">Room 5</td>
       </tr>
       <tr>
         <td>Evelina Basenko, PhD</td>
         <td>University of Liverpool, UK</td>
-        <td>Room 6</td>
+        <td style="text-align: center;">Room 6</td>
       </tr>
       <tr>
         <td>Kathryn Crouch, PhD</td>
         <td>University of Glasgow, UK</td>
-        <td>Room 7</td>
+        <td style="text-align: center;">Room 7</td>
       </tr>
     </tbody>
   </table>
@@ -239,7 +239,7 @@ div.instructor-table {
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
-            <td>Lecture- Introduction to VEuPathDB resources</td>
+            <td>Introduction to VEuPathDB resources</td>
             <td></td>
           </tr>
           <tr>
@@ -326,7 +326,7 @@ div.instructor-table {
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
-            <tdDiscussion, Q&amp;A (optional)</td>
+            <td>Discussion, Q&amp;A (optional)</td>
             <td></td>
           </tr>
         </tbody>
