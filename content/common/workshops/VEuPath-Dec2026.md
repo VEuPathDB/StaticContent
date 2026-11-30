@@ -123,7 +123,7 @@ div.instructor-table {
 
 
   <div class="centered-title">
-     <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here</a> by Friday, December 4, 2025. Once registration closes, participants will receive an email with zoom details.</h4>
+     <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here</a> by Friday, December 4, 2026. Once registration closes, participants will receive an email with zoom details.</h4>
      <h4>Workshop times: 10 AM - 1 PM (EST) daily- <a href="https://dateful.com/time-zone-converter" target="_blank">https://dateful.com/time-zone-converter</a></h4>
      <!--<h4>Registration for this workshop is closed. If you missed the registration deadline, please stay tuned for more virtual workshops coming soon. Materials from this workshop will be available to the VEuPathDB community for asynchronous learning after the workshop ends.</h4>-->
       <!--<h4>All materials from this workshop are now available to the VEuPathDB community for asynchronous learning. Please see the right-most column of the <a href="#Schedule">schedule</a> below for links to PDF exercises and lecture recordings.</h4>-->
@@ -265,7 +265,7 @@ div.instructor-table {
           </tr>
           <tr>
             <td>12:50 - 1:00 PM</td>
-            <td>Summary of DAY 1</td>
+            <td>Summary of day 1</td>
             <td></td>
           </tr>
           <tr>
@@ -321,12 +321,12 @@ div.instructor-table {
           </tr>
           <tr>
             <td>12:50 - 1:00 PM</td>
-            <td>Summary of DAY 2</td>
+            <td>Summary of day 2</td>
             <td></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
-            <td>Optional discussion</td>
+            <tdDiscussion, Q&amp;A (optional)</td>
             <td></td>
           </tr>
         </tbody>
@@ -396,7 +396,7 @@ div.instructor-table {
           </tr>
           <tr>
             <td>12:50 - 1:00 PM</td>
-            <td>Summary of DAY 3</td>
+            <td>Summary of day 3</td>
             <td></td>
           </tr>
           <tr>
@@ -421,12 +421,7 @@ div.instructor-table {
         </thead>
         <tbody>
           <tr>
-            <td>10:00 - 10:10 AM</td>
-            <td>Welcome &amp; Workshop Overview</td>
-            <td></td>
-          </tr>
-          <tr>
-            <td>10:10 - 10:15 AM</td>
+            <td>10:00 - 10:15 AM</td>
             <td>Introduction to User-Uploaded Datasets</td>
             <td></td>
           </tr>
@@ -462,7 +457,7 @@ div.instructor-table {
           </tr>
           <tr>
             <td>12:40 - 12:50 PM</td>
-            <td>Summary of DAY 4</td>
+            <td>Summary of day 4</td>
             <td></td>
           </tr>
           <tr>
