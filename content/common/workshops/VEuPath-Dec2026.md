@@ -123,18 +123,17 @@ div.instructor-table {
 
 
   <div class="centered-title">
-     <h4>Registration deadline is Friday, December 4, 2025. Register by completing the <a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">registration form</a>. Once registration closes, participants will receive an email with zoom details.</h4>
+     <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here</a> by Friday, December 4, 2026. Once registration closes, participants will receive an email with zoom details.</h4>
      <h4>Workshop times: 10 AM - 1 PM (EST) daily- <a href="https://dateful.com/time-zone-converter" target="_blank">https://dateful.com/time-zone-converter</a></h4>
-      <h4><a href="https://upenn.co1.qualtrics.com/jfe/form/SV_0SXPKVhX54zRwi2" target="_blank">Register here.</a></h4>
      <!--<h4>Registration for this workshop is closed. If you missed the registration deadline, please stay tuned for more virtual workshops coming soon. Materials from this workshop will be available to the VEuPathDB community for asynchronous learning after the workshop ends.</h4>>-->
       <!--<h4>All materials from this workshop are now available to the VEuPathDB community for asynchronous learning. Please see the right-most column of the <a href="#Schedule">schedule</a> below for links to PDF exercises and lecture recordings.</h4>>-->
-      <img style="width: 35em; margin-top: 0.5em; display: block; margin-left: auto; margin-right: auto; border:1px solid #000000" src="{{ "/assets/images/workshops/workshop_2026.png" | absolute_url }}" alt="2025VEuPathDBworkshop"/>
+      <img style="width: 60em; margin-top: 0.5em; display: block; margin-left: auto; margin-right: auto; border:1px solid #000000" src="{{ "/assets/images/workshops/workshop_2026.png" | absolute_url }}" alt="2026VEuPathDBworkshop"/>
   </div>
 
 
 <div class="contents">
 
-  <div class="anchor"><a name="FungiDB-ACE-2023"></a></div>
+  <div class="anchor"><a name="VEuPathDB-Virtual-2026"></a></div>
   <div class="workshop">
   
   <p><h2>About the workshop</h2></p>
@@ -330,7 +329,6 @@ div.instructor-table {
           <tr>
             <td>1:00 - 1:30 PM<br></td>
             <td>Optional discussion</td>
-            <td>
           </tr>
         </tbody>
       </table>
@@ -425,12 +423,7 @@ div.instructor-table {
         </thead>
         <tbody>         
           <tr>
-            <td>10:00 - 10:10 AM <br></td>
-            <td>Welcome & Workshop Overview</td>
-            <td></td>
-          </tr>
-          <tr>
-            <td>10:10 - 10:15 AM<br></td>
+            <td>10:00 - 10:15 AM<br></td>
             <td>Introduction to User-Uploaded Datasets</td>
             <td></td>
           </tr>    
