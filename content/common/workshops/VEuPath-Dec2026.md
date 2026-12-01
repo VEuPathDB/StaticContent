@@ -259,12 +259,12 @@ div.instructor-table {
             <td></td>
           </tr>
           <tr>
-            <td>12:05 - 12:50 PM</td>
+            <td>12:05 - 12:55 PM</td>
             <td>Breakout session- Search strategies</td>
             <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Search_Strategies.pdf' | absolute_url}}">Search Strategies Exercise</a>--></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM</td>
+            <td>12:55 - 1:00 PM</td>
             <td>Summary of day 1</td>
             <td></td>
           </tr>
@@ -315,12 +315,12 @@ div.instructor-table {
             <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Explore_gene_models.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a>--></td>
           </tr>
           <tr>
-            <td>12:10 - 12:50 PM</td>
+            <td>12:10 - 12:55 PM</td>
             <td>Downloading data from VEuPathDB</td>
             <td></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM</td>
+            <td>12:55 - 1:00 PM</td>
             <td>Summary of day 2</td>
             <td></td>
           </tr>
@@ -388,14 +388,14 @@ div.instructor-table {
             <td></td>
           </tr>
           <tr>
-            <td>12:15 - 12:50 PM</td>
+            <td>12:15 - 12:55 PM</td>
             <td>Breakout session- Orthology</td>
             <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Orthology_OrthoMCL.pdf' | absolute_url}}">Orthology OrthoMCL exercise</a><br>
               <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_phyletic.pdf' | absolute_url}}">Orthology Phyletic Patterns Exercise</a><br>
               <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_complexSearch.pdf' | absolute_url}}">Orthology Complex Search Exercise (optional)</a>--></td>
           </tr>
           <tr>
-            <td>12:50 - 1:00 PM</td>
+            <td>12:55 - 1:00 PM</td>
             <td>Summary of day 3</td>
             <td></td>
           </tr>
@@ -451,12 +451,12 @@ div.instructor-table {
             <td></td>
           </tr>
           <tr>
-            <td>12:10 - 12:40 PM</td>
+            <td>12:10 - 12:45 PM</td>
             <td>Breakout session- Exploring data tables</td>
             <td></td>
           </tr>
           <tr>
-            <td>12:40 - 12:50 PM</td>
+            <td>12:45 - 12:50 PM</td>
             <td>Summary of day 4</td>
             <td></td>
           </tr>
