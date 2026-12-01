@@ -126,8 +126,9 @@ tags: [general]
     <div>Chitnis group, Institut Pasteur FR</div>
     <div>Chiurillo group, Univ Cincinnati US</div>
     <div>Christensen group, Northwestern Univ US</div>
-    <div>Cingoz lab, Univ Glasgow UK</div>
+    <div>Cingoz group, Univ Glasgow UK</div>
     <div>Collins group, UT Southwestern US</div>
+    <div>Cordy group, Wake Forest Univ U</div>
     <div>Corvi group, Chascomús Technol Inst (INTECH) AR</div>
     <div>Cramer group, Dartmouth College US</div>
     <div>Cribb group, National Univ of Rosario AR</div>
@@ -229,7 +230,7 @@ tags: [general]
     <div>Heussler group, Univ Bern CH</div>
     <div>Hill & Jackson-Hayes groups, Rhodes College US</div>
     <div>Hill group, Univ of California, Los Angeles US</div>
-    <div>Ho lab, Columbia Univ US</div>
+    <div>Ho group, Columbia Univ US</div>
     <div>Holmes group, Univ of Missouri‚ Kansas City US</div>
     <div>Horn group, Univ Dundee UK</div>
     <div>Hovel-Miner group, Stony Brook Univ US</div>
@@ -408,7 +409,7 @@ tags: [general]
     <div>Ralph group, Univ Melbourne AU</div>
     <div>Ramaprasad group, Univ Glasgow UK</div>
     <div>Ramirez-Flores group, CINVESTAV MX</div>
-    <div>Ramón lab, Bioquímica, Univ Republica UY</div>
+    <div>Ramón group, Bioquímica, Univ Republica UY</div>
     <div>Rayner group, Univ Cambridge UK</div>
     <div>Reece group, Univ Edinburgh UK</div>
     <div>Robello group, Institut Pasteur de Montevideo UY</div>
@@ -423,14 +424,14 @@ tags: [general]
     <div>Richard group, Univ Laval CA</div>
     <div>Roos group, Univ Pennsylvania US</div>
     <div>Rosales-Encina group, CINVESTAV MX</div>
-    <div>Rose lab, Univ California San Diego US</div>
+    <div>Rose group, Univ California San Diego US</div>
     <div>Rottenberg group, Univ Bern CH</div>
     <div>Sachs group, Texas A&M Univ US</div>
     <div>Saeij group, Univ of California, Davis US</div>
     <div>Sakuma group, RIKEN JP</div>
     <div>Salavati group, McGill Univ CA</div>
     <div>Samuelson group, Boston Univ US</div>
-    <div>Sanglard lab, Univ of Lausanne CH</div>
+    <div>Sanglard group, Univ of Lausanne CH</div>
     <div>Santiago-Tirado group, Univ Notre Dame US</div>
     <div>Sasaki group, National Inst of Infectious Diseases JP</div>
     <div>Santos group, Univ Paris-Saclay FR</div>
