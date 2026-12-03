@@ -392,6 +392,7 @@ tags: [general]
     <div>Pavlovic-Djuranovic group, Washington Univ US</div>
     <div>Peraza Reyes group, National Autonomous Univ MX</div>
     <div>Pereira group, Catholic Univ of Portugal PT</div>
+    <div>Pernas group, Univ of California, Los Angeles US</div>
     <div>Pesquisa ICC, FIOCRUZ BR</div>
     <div>Peterson group, Univ of Georgia US</div>
     <div>Phadke group, California State Univ US</div>
