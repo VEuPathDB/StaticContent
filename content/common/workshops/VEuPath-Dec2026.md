@@ -210,6 +210,11 @@ div.instructor-table {
         <td>University of Glasgow, UK</td>
         <td style="text-align: center;">Room 7</td>
       </tr>
+      <tr>
+        <td>Danica Helb, PhD</td>
+        <td>University of Pennsylvania, USA</td>
+        <td style="text-align: center;">Room 8</td>
+      </tr>
     </tbody>
   </table>
 </div>
