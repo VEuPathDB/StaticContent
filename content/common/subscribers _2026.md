@@ -145,6 +145,7 @@ tags: [general]
     <div>Dave Anderson, Independent researcher US</div>
     <div>Davis group, Univ Iowa US</div>
     <div>Davis group, Univ of Nebraska at Omaha US</div>
+    <div>Dean group, Univ Warwick UK</div>
     <div>Debler group, Thomas Jefferson Univ US</div>
     <div>de Graffenried group, Brown Univ US</div>
     <div>Deitsch group, Weill Cornell Medicine US</div>
@@ -466,6 +467,7 @@ tags: [general]
     <div>Soldati-Favre group, Univ Genève CH</div>
     <div>Sorrells group, Yale Univ US</div>
     <div>Spaeth group, Institut Pasteur FR</div>
+    <div>Springer group, Univ of Massachusetts Amherst US</div>
     <div>Stajich group, Univ California Riverside US</div>
     <div>Stefely group, Morgridge Inst US</div>
     <div>Sterkers group, Univ Montpellier FR</div>
