@@ -250,8 +250,8 @@ div.instructor-table {
           <tr>
             <td>10:45 - 11:30 AM</td>
             <td>Breakout session- Site Search and Gene Pages</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}">Site Search Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}">Gene Page Exercise</a>--></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}">Site Search Exercise</a><br>
+              <a  target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}">Gene Page Exercise</a></td>
           </tr>
           <tr>
             <td>11:30 - 11:50 AM</td>
@@ -266,7 +266,7 @@ div.instructor-table {
           <tr>
             <td>12:05 - 12:55 PM</td>
             <td>Breakout session- Search strategies</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}">Search Strategies Exercise</a>--></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}">Search Strategies Exercise</a></td>
           </tr>
           <tr>
             <td>12:55 - 1:00 PM</td>
