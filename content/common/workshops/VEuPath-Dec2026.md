@@ -320,7 +320,12 @@ div.instructor-table {
             <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Explore_gene_models.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a>--></td>
           </tr>
           <tr>
-            <td>12:10 - 12:55 PM</td>
+            <td>12:10 - 12:40 PM</td>
+            <td>Discussion of gene model exploration</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>12:40 - 12:55 PM</td>
             <td>Downloading data from VEuPathDB</td>
             <td></td>
           </tr>
