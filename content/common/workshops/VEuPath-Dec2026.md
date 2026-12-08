@@ -302,7 +302,7 @@ div.instructor-table {
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Breakout session- Genome browser basics</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Genome_browser_basics.pdf' | absolute_url}}">Genome Browser Basics Exercise</a>--></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}">Genome Browser Basics Exercise</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:00 AM</td>
@@ -317,7 +317,7 @@ div.instructor-table {
           <tr>
             <td>11:20 AM - 12:10 PM</td>
             <td>Breakout session- Exploring gene models</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Explore_gene_models.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a>--></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/Explore_gene_models_2026.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a></td>
           </tr>
           <tr>
             <td>12:10 - 12:40 PM</td>
