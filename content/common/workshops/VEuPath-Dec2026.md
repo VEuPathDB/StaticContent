@@ -18,7 +18,7 @@ tags: [workshop-exercise]
   }
 
 div.static-content details summary, details ul {
-  margin-top: 1em;
+  margin-top: 1esm;
 }
 div.static-content details summary {
   font-size: 150%;
@@ -331,17 +331,18 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Introduction to the genome browser</td>
-            <td></td>
+            <td><a href="https://youtu.be/nELH1kRxQAw target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Introduction to the genome browser</span></a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Breakout session- Genome browser basics</td>
-            <td><a target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Genome Browser Basics</span></a></td>
+          <td><a target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Genome Browser Basics</span></a>
+          </td>
           </tr>
           <tr>
             <td>10:45 - 11:00 AM</td>
             <td>Exploring gene models</td>
-            <td></td>
+            <td><a href="https://youtu.be/6Y7VIXGQxvo target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Assessing gene models part 1</span></a></td>
           </tr>
           <tr>
             <td>11:00 - 11:20 AM</td>
@@ -356,17 +357,17 @@ div.instructor-table {
           <tr>
             <td>12:10 - 12:40 PM</td>
             <td>Discussion of gene model exploration</td>
-            <td></td>
+            <td><a href="https://youtu.be/KuX1jyFeeJ8 target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Assessing gene models part 2</span></a></td>
           </tr>
           <tr>
             <td>12:40 - 12:55 PM</td>
             <td>Downloading data from VEuPathDB</td>
-            <td></td>
+            <td><a href="https://youtu.be/vfGLK3YftpA target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Downloading data from VEuPathDB</span></a></td>
           </tr>
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 2</td>
-            <td></td>
+            <td><a href="https://youtu.be/rgKhJe0uOQM target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Day 2 summary and wrap-up></a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
