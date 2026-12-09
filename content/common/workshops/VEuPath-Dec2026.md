@@ -284,8 +284,8 @@ div.instructor-table {
           <tr>
             <td>10:45 - 11:30 AM</td>
             <td>Breakout session- Site Search and Gene Pages</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}">Exercise: Site Search</a><br>
-              <a  target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}">Exercise: Gene Page</a></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Site Search</span></a><br>
+              <a target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Gene Page</span></a></td>
           </tr>
           <tr>
             <td>11:30 - 11:50 AM</td>
@@ -300,7 +300,7 @@ div.instructor-table {
           <tr>
             <td>12:05 - 12:55 PM</td>
             <td>Breakout session- Search strategies</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}">Exercise: Search Strategies</a></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Search Strategies</span></a></td>
           </tr>
           <tr>
             <td>12:55 - 1:00 PM</td>
@@ -336,7 +336,7 @@ div.instructor-table {
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Breakout session- Genome browser basics</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}">Exercise: Genome Browser Basics</a></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Genome Browser Basics</span></a></td>
           </tr>
           <tr>
             <td>10:45 - 11:00 AM</td>
@@ -351,7 +351,7 @@ div.instructor-table {
           <tr>
             <td>11:20 AM - 12:10 PM</td>
             <td>Breakout session- Exploring gene models</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/Explore_gene_models_2026.pdf' | absolute_url}}">Exercise: Exploring gene models</a></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/Explore_gene_models_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Exploring gene models</span></a></td>
           </tr>
           <tr>
             <td>12:10 - 12:40 PM</td>
@@ -397,15 +397,15 @@ div.instructor-table {
           <tr>
             <td>10:15 - 10:45 AM</td>
             <td>Breakout session- Transcriptomics, Proteomics, GO Enrichment</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics.pdf' | absolute_url}}">Transcriptomics Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics.pdf' | absolute_url}}">Proteomics Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/GO_Enrichment.pdf' | absolute_url}}">GO Enrichment Exercise</a><br><br>
+            <td><!--<a target="_blank" href="{{'/documents/2025Virtual/Transcriptomics.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Transcriptomics Exercise</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Proteomics.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Proteomics Exercise</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/GO_Enrichment.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>GO Enrichment Exercise</span></a><br><br>
               BONUS exercises:<br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_fungidb.pdf' | absolute_url}}">Transcriptomics- FungiDB</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_vectorbase.pdf' | absolute_url}}">Transcriptomics- VectorBase</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_fungidb.pdf' | absolute_url}}">Proteomics- FungiDB</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_plasmodb.pdf' | absolute_url}}">Proteomics- PlasmoDB</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_toxodb.pdf' | absolute_url}}">Proteomics- ToxoDB</a>--></td>
+              <a target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_fungidb.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Transcriptomics- FungiDB</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Transcriptomics_bonus_vectorbase.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Transcriptomics- VectorBase</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_fungidb.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Proteomics- FungiDB</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_plasmodb.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Proteomics- PlasmoDB</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Proteomics_bonus_toxodb.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Proteomics- ToxoDB</span></a>--></td>
           </tr>
           <tr>
             <td>10:45 - 10:55 AM</td>
@@ -420,7 +420,7 @@ div.instructor-table {
           <tr>
             <td>11:10 - 11:35 AM</td>
             <td>Breakout session- scRNA-Seq</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/scRNAseq.pdf' | absolute_url}}">Single-Cell RNA-seq Exercise</a>--></td>
+            <td><!--<a target="_blank" href="{{'/documents/2025Virtual/scRNAseq.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Single-Cell RNA-seq Exercise</span></a>--></td>
           </tr>
           <tr>
             <td>11:35 - 11:45 AM</td>
@@ -435,9 +435,9 @@ div.instructor-table {
           <tr>
             <td>12:15 - 12:55 PM</td>
             <td>Breakout session- Orthology</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/Orthology_OrthoMCL.pdf' | absolute_url}}">Orthology OrthoMCL exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_phyletic.pdf' | absolute_url}}">Orthology Phyletic Patterns Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2025Virtual/Orthology_complexSearch.pdf' | absolute_url}}">Orthology Complex Search Exercise (optional)</a>--></td>
+            <td><!--<a target="_blank" href="{{'/documents/2025Virtual/Orthology_OrthoMCL.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Orthology OrthoMCL exercise</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Orthology_phyletic.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Orthology Phyletic Patterns Exercise</span></a><br>
+              <a target="_blank" href="{{'/documents/2025Virtual/Orthology_complexSearch.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Orthology Complex Search Exercise (optional)</span></a>--></td>
           </tr>
           <tr>
             <td>12:55 - 1:00 PM</td>
@@ -473,7 +473,7 @@ div.instructor-table {
           <tr>
             <td>10:15 - 10:50 AM</td>
             <td>Breakout session- Uploading phenotype data</td>
-            <td><!--<a  target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}">Site Search Exercise</a>--></td>
+            <td><!--<a target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Site Search Exercise</span></a>--></td>
           </tr>
           <tr>
             <td>10:50 - 11:00 AM</td>
