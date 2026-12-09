@@ -240,12 +240,12 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Welcome &amp; Workshop Overview</td>
-            <td>:arrow_forward: <a href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
+            <td>▶️ <a href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Introduction to VEuPathDB resources</td>
-            <td>:arrow_forward: <a href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
+            <td>▶️ <a href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:30 AM</td>
