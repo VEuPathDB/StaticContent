@@ -259,29 +259,29 @@ div.instructor-table {
     <summary><b>Schedule</b> </summary>
     <p> Zoom channel will open 5 min prior to the workshop start and will remain open for 30 min after the workshop ends each day for any additional questions from the participants. We are happy to use the optional discussion time at the end of the day to discuss any topics of interest, including further background information related to that day’s exercises, questions about using VEuPathDB to address user-specific research challenges, questions about the financial status and future of VEuPathDB and other database resources, etc. We are also happy to extend this discussion period beyond 30 min if needed.</p> 
     <br>
-    <table class="hor-minimalist-a">
+    <table class="hor-minimalist-a" style="width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left;">
         <thead>
           <tr>
-            <th colspan="3" class="break"><b>Tuesday, 8 December 2026</b></th>
+            <th colspan="3" class="break" style="font-size: 125%; color: #069; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left;"><b>Tuesday, 8 December 2026</b></th>
           </tr>
           <tr>
-            <th class="time">Time (US Eastern)</th>
-            <th class="event">Topic </th>
-            <th class="recording">Lecture recording or Exercise PDF</th>
+            <th class="time" style="width: 20%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Time (US Eastern)</th>
+            <th class="event" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Topic </th>
+            <th class="recording" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Welcome &amp; Workshop Overview</td>
-            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/-fmNSV_hqpA" title="Workshop Overview" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
+            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/-fmNSV_hqpA" title="Workshop Overview" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Introduction to VEuPathDB resources</td>
-            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/nWRv49s8BRo" title="Intro to VEuPathDB" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
+            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/nWRv49s8BRo" title="Intro to VEuPathDB" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:30 AM</td>
@@ -297,8 +297,8 @@ div.instructor-table {
           <tr>
             <td>11:50 AM - 12:05 PM</td>
             <td>Introduction to search strategies</td>
-            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/UFPQl97B6eE" title="Intro to Search Strategies" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
+            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/UFPQl97B6eE" title="Intro to Search Strategies" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
           </tr>
           <tr>
             <td>12:05 - 12:55 PM</td>
@@ -308,8 +308,8 @@ div.instructor-table {
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 1</td>
-            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/qbJDEo_GklA" title="Day 1 Summary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
+            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/qbJDEo_GklA" title="Day 1 Summary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
@@ -320,15 +320,15 @@ div.instructor-table {
       </table>
       <br>
       <br>       
-      <table class="hor-minimalist-a">
+      <table class="hor-minimalist-a" style="width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left;">
         <thead>
           <tr>
-            <th colspan="3" class="break"><b>Wednesday, 9 December 2026</b></th>
+            <th colspan="3" class="break" style="font-size: 125%; color: #069; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left;"><b>Wednesday, 9 December 2026</b></th>
           </tr>
           <tr>
-            <th class="time">Time (US Eastern)</th>
-            <th class="event">Topic </th>
-            <th class="recording">Lecture recording or Exercise PDF</th>
+            <th class="time" style="width: 20%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Time (US Eastern)</th>
+            <th class="event" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Topic </th>
+            <th class="recording" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
         <tbody>
@@ -381,15 +381,15 @@ div.instructor-table {
       </table>
       <br>
       <br>
-      <table class="hor-minimalist-a">
+      <table class="hor-minimalist-a" style="width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left;">
         <thead>
           <tr>
-            <th colspan="3" class="break"><b>Thursday, 10 December 2026</b></th>
+            <th colspan="3" class="break" style="font-size: 125%; color: #069; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left;"><b>Thursday, 10 December 2026</b></th>
           </tr>
           <tr>
-            <th class="time">Time (US Eastern)</th>
-            <th class="event">Topic </th>
-            <th class="recording">Lecture recording or Exercise PDF</th>
+            <th class="time" style="width: 20%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Time (US Eastern)</th>
+            <th class="event" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Topic </th>
+            <th class="recording" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
         <tbody>
@@ -457,15 +457,15 @@ div.instructor-table {
       </table>
       <br>
       <br>
-      <table class="hor-minimalist-a">
+      <table class="hor-minimalist-a" style="width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left;">
         <thead>
           <tr>
-            <th colspan="3" class="break"><b>Friday, 11 December 2026</b></th>
+            <th colspan="3" class="break" style="font-size: 125%; color: #069; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left;"><b>Friday, 11 December 2026</b></th>
           </tr>
           <tr>
-            <th class="time">Time (US Eastern)</th>
-            <th class="event">Topic </th>
-            <th class="recording">Lecture recording or Exercise PDF</th>
+            <th class="time" style="width: 20%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Time (US Eastern)</th>
+            <th class="event" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Topic </th>
+            <th class="recording" style="width: 40%; border-bottom: 2px solid #6678b1; padding: 0.5em; text-align: left; color: #039; font-weight: 400;">Lecture recording or Exercise PDF</th>
           </tr>
         </thead>
         <tbody>
