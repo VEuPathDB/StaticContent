@@ -261,7 +261,7 @@ div.instructor-table {
           <tr>
             <td>11:50 AM - 12:05 PM</td>
             <td>Introduction to search strategies</td>
-            <td><a href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
+            <td>▶️ <a href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
           </tr>
           <tr>
             <td>12:05 - 12:55 PM</td>
@@ -271,7 +271,7 @@ div.instructor-table {
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 1</td>
-            <td><a href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
+            <td>▶️ <a href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
