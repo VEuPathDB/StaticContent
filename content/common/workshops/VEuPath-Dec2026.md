@@ -240,18 +240,18 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Welcome &amp; Workshop Overview</td>
-            <td><a href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
+            <td><a href="https://youtu.be/-fmNSV_hqpA" target="_blank">U+25B6 Video: Workshop Overview</a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Introduction to VEuPathDB resources</td>
-            <td><a href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
+            <td><a href="https://youtu.be/nWRv49s8BRo" target="_blank">U+25B6 Video: Intro to VEuPathDB</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:30 AM</td>
             <td>Breakout session- Site Search and Gene Pages</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}">Site Search Exercise</a><br>
-              <a  target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}">Gene Page Exercise</a></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/SiteSearch_2026.pdf' | absolute_url}}">Exercise: Site Search</a><br>
+              <a  target="_blank" href="{{'/documents/2026Virtual/GenePage_2026.pdf' | absolute_url}}">Exercise: Gene Page</a></td>
           </tr>
           <tr>
             <td>11:30 - 11:50 AM</td>
@@ -266,7 +266,7 @@ div.instructor-table {
           <tr>
             <td>12:05 - 12:55 PM</td>
             <td>Breakout session- Search strategies</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}">Search Strategies Exercise</a></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/SearchStrategies_2026.pdf' | absolute_url}}">Exercise: Search Strategies</a></td>
           </tr>
           <tr>
             <td>12:55 - 1:00 PM</td>
@@ -302,7 +302,7 @@ div.instructor-table {
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Breakout session- Genome browser basics</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}">Genome Browser Basics Exercise</a></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/Genome_browser_basics_2026.pdf' | absolute_url}}">Exercise: Genome Browser Basics</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:00 AM</td>
@@ -317,7 +317,7 @@ div.instructor-table {
           <tr>
             <td>11:20 AM - 12:10 PM</td>
             <td>Breakout session- Exploring gene models</td>
-            <td><a  target="_blank" href="{{'/documents/2026Virtual/Explore_gene_models_2026.pdf' | absolute_url}}">Exploring gene models in the genome browser- Exercise</a></td>
+            <td><a  target="_blank" href="{{'/documents/2026Virtual/Explore_gene_models_2026.pdf' | absolute_url}}">Exercise: Exploring gene models</a></td>
           </tr>
           <tr>
             <td>12:10 - 12:40 PM</td>
