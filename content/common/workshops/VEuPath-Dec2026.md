@@ -274,14 +274,12 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Welcome &amp; Workshop Overview</td>
-            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/-fmNSV_hqpA" title="Workshop Overview" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
+            <td><a href="https://youtu.be/-fmNSV_hqpA" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Workshop Overview</span></a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Introduction to VEuPathDB resources</td>
-            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/nWRv49s8BRo" title="Intro to VEuPathDB" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
+            <td><a href="https://youtu.be/nWRv49s8BRo" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Intro to VEuPathDB</span></a></td>
           </tr>
           <tr>
             <td>10:45 - 11:30 AM</td>
@@ -297,8 +295,7 @@ div.instructor-table {
           <tr>
             <td>11:50 AM - 12:05 PM</td>
             <td>Introduction to search strategies</td>
-            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/UFPQl97B6eE" title="Intro to Search Strategies" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
+            <td><a href="https://youtu.be/UFPQl97B6eE" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Intro to Search Strategies</span></a></td>
           </tr>
           <tr>
             <td>12:05 - 12:55 PM</td>
@@ -308,8 +305,7 @@ div.instructor-table {
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 1</td>
-            <td><div class="yt-embed" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin-top: 0.25em;"><iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 6px;" src="https://www.youtube-nocookie.com/embed/qbJDEo_GklA" title="Day 1 Summary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-              <a class="yt-caption" style="display: block; font-size: 90%; margin-top: 0.3em;" href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
+            <td><a href="https://youtu.be/qbJDEo_GklA" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Day 1 Summary</span></a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
