@@ -45,9 +45,46 @@ tr.break td {
   background-color: #DCDCDC;
 }
 
+/* Schedule tables: force every day's table to the same full width
+   with fixed column proportions, so the header rules line up. */
+details table.hor-minimalist-a {
+  display: table !important;
+  table-layout: fixed;
+  box-sizing: border-box;
+  width: calc(100% - 4em);
+  margin-left: 2em;
+  margin-right: 2em;
+}
 table.hor-minimalist-a {
   text-align: left;
+}
+/* Day heading row (e.g. "Tuesday, 8 December 2026") */
+table.hor-minimalist-a th.break {
+  font-size: 125%;
+  color: #069;
+  border-bottom: 2px solid #6678b1;
+}
+/* Embedded YouTube players */
+.yt-embed {
+  position: relative;
   width: 100%;
+  max-width: 320px;
+  aspect-ratio: 16 / 9;
+  margin-top: 0.25em;
+}
+.yt-embed iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 6px;
+}
+.yt-caption {
+  display: block;
+  font-size: 90%;
+  margin-top: 0.3em;
 }
 table.hor-minimalist-a th {
   font-size: 110%;
@@ -89,11 +126,8 @@ th.time {
 th.event {
   width: 40%;
 }
-th.author {
-  width: 20%;
-}
 th.recording {
-  width: 20%;
+  width: 40%;
 }
 div.centered-title {
     border: 1px solid black;
@@ -240,12 +274,14 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:10 AM</td>
             <td>Welcome &amp; Workshop Overview</td>
-            <td>▶️ <a href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
+            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/-fmNSV_hqpA" title="Workshop Overview" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" href="https://youtu.be/-fmNSV_hqpA" target="_blank">Video: Workshop Overview</a></td>
           </tr>
           <tr>
             <td>10:10 - 10:45 AM</td>
             <td>Introduction to VEuPathDB resources</td>
-            <td>▶️ <a href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
+            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/nWRv49s8BRo" title="Intro to VEuPathDB" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" href="https://youtu.be/nWRv49s8BRo" target="_blank">Video: Intro to VEuPathDB</a></td>
           </tr>
           <tr>
             <td>10:45 - 11:30 AM</td>
@@ -261,7 +297,8 @@ div.instructor-table {
           <tr>
             <td>11:50 AM - 12:05 PM</td>
             <td>Introduction to search strategies</td>
-            <td>▶️ <a href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
+            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/UFPQl97B6eE" title="Intro to Search Strategies" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" href="https://youtu.be/UFPQl97B6eE" target="_blank">Video: Intro to Search Strategies</a></td>
           </tr>
           <tr>
             <td>12:05 - 12:55 PM</td>
@@ -271,7 +308,8 @@ div.instructor-table {
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 1</td>
-            <td>▶️ <a href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
+            <td><div class="yt-embed"><iframe src="https://www.youtube-nocookie.com/embed/qbJDEo_GklA" title="Day 1 Summary" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+              <a class="yt-caption" href="https://youtu.be/qbJDEo_GklA" target="_blank">Video: Day 1 Summary</a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
@@ -341,6 +379,7 @@ div.instructor-table {
           </tr>
         </tbody>
       </table>
+      <br>
       <br>
       <table class="hor-minimalist-a">
         <thead>
