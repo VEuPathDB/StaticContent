@@ -467,7 +467,7 @@ div.instructor-table {
           <tr>
             <td>10:15 - 10:50 AM</td>
             <td>Breakout session- Uploading phenotype data</td>
-            <td><!--<a target="_blank" href="{{'/documents/2025Virtual/SiteSearch_worksheet.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Site Search Exercise</span></a>--></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/Exercise_DIY_Phenotype_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Uploading Phenotype Data</span></a></td>
           </tr>
           <tr>
             <td>10:50 - 11:00 AM</td>
@@ -482,7 +482,7 @@ div.instructor-table {
           <tr>
             <td>11:15 AM - 12:00 PM</td>
             <td>Breakout session- Uploading RNA-seq raw counts data</td>
-            <td></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/Exercise_DIY_RNA-seq_raw_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Uploading RNA-seq Raw Counts Data</span></a></td>
           </tr>
           <tr>
             <td>12:00 - 12:10 PM</td>
@@ -492,7 +492,7 @@ div.instructor-table {
           <tr>
             <td>12:10 - 12:45 PM</td>
             <td>Breakout session- Exploring data tables</td>
-            <td></td>
+            <td><a target="_blank" href="{{'/documents/2026Virtual/Exercise_Data_Table_2026.pdf' | absolute_url}}" title="Open PDF" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none; margin: 0.15em 0;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069;"><span style="display: block; width: 10px; height: 13px; border-radius: 1.5px; background: linear-gradient(#069,#069) 2px 3px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 6px/6px 1px no-repeat, linear-gradient(#069,#069) 2px 9px/4px 1px no-repeat, #fff;"></span></span><span>Exercise: Exploring Data Tables</span></a></td>
           </tr>
           <tr>
             <td>12:45 - 12:50 PM</td>
