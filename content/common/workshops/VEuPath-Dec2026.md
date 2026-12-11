@@ -393,7 +393,7 @@ div.instructor-table {
           <tr>
             <td>10:00 - 10:15 AM</td>
             <td>Introduction to Transcriptomics and Proteomics data</td>
-            <td></td>
+            <td><a href="https://youtu.be/LmzM5ouK8J0" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Introduction to Transcriptomics and Proteomics data</span></a></td>
           </tr>
           <tr>
             <td>10:15 - 10:45 AM</td>
@@ -410,7 +410,7 @@ div.instructor-table {
           <tr>
             <td>10:55 - 11:10 AM</td>
             <td>Introduction to Single Cell RNAseq analysis (scRNA-Seq)</td>
-            <td></td>
+            <td><a href="https://youtu.be/HO3hC36O0gM" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Introduction to Single Cell RNAseq analysis (scRNA-Seq)</span></a></td>
           </tr>
           <tr>
             <td>11:10 - 11:35 AM</td>
@@ -425,7 +425,7 @@ div.instructor-table {
           <tr>
             <td>11:45 AM - 12:15 PM</td>
             <td>Lecture- Orthology &amp; Cross-species Functional Inference</td>
-            <td></td>
+            <td><a href="https://youtu.be/Z-oB_3ANISg" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Orthology & Cross-species Functional Inference</span></a></td>
           </tr>
           <tr>
             <td>12:15 - 12:55 PM</td>
@@ -436,7 +436,7 @@ div.instructor-table {
           <tr>
             <td>12:55 - 1:00 PM</td>
             <td>Summary of day 3</td>
-            <td></td>
+            <td><a href="https://youtu.be/QqDjCnkednM" target="_blank" title="Watch on YouTube" style="display: inline-flex; align-items: center; gap: 0.5em; text-decoration: none;"><span style="display: inline-flex; align-items: center; justify-content: center; flex: none; width: 1.8em; height: 1.8em; border-radius: 50%; background: #069; color: #fff; font-size: 0.9em; line-height: 1;"><span style="margin-left: 0.15em;">&#9654;</span></span><span>Day 3 summary and wrap-up</span></a></td>
           </tr>
           <tr>
             <td>1:00 - 1:30 PM</td>
