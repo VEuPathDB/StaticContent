@@ -42,7 +42,7 @@ div.static-content {
 </style>
 
 <h1>Disease Research Supported by VEuPathDB</h1>
-<i>Last updated on May 13, 2025</i>
+<i>Last updated on December 15, 2026</i>
 <br><br><br>
 
 <div class="static-content">
