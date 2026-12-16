@@ -67,7 +67,6 @@ tags: [general]
     <div>Azuara group, Autonomous Univ MX</div>
     <div>Bakari-Soale group, Univ Nottingham UK</div>
     <div>Balbino group, Federal Univ Pernambuco BR</div>
-    <div>Ballou group, Univ Exeter UK</div>
     <div>Bangs group, Univ Buffalo US</div>
     <div>Barber group, Friedrich Schiller Univ Jena DE</div>
     <div>Barker group, Northern Arizona Univ US</div>
@@ -567,6 +566,7 @@ tags: [general]
    <div>Leibniz-HKI DE- Brakhage & Blango groups</div>
    <div>Liverpool School of Tropical Medicine UK</div>
    <div>Malaria and Neglected Parasitic Diseases Program, ISGLOBAL, Barcelona ES- Cortés, Mayor, Dobaño, Fernandez-Becerra, Moncunill, Padilla, Izquierdo, Fernandez-Busquets, del Portillo groups</div>
+   <div>Mycology Bioimaging Initiative- Ballou group (Univ Exeter UK), Wallace group (Univ Edinburgh UK), Hoving group (Univ Cape Tow SA)</div>
    <div>Novartis – multiple groups</div>
    <div>Royal Veterinary College UK- Xia and Blake groups</div>
    <div>TMRC India- CMC Vellore and IIPH Shillong</div>
