@@ -5,25 +5,29 @@ category: [HelminthDB]
 ---
 
 <style>
-/* ---------- Release 72 news post ---------- */
-.newswrapper-68e-Feb7-2025 {
+/* ---------- News post style v2 ----------
+   Change the three colors below to match the site. */
+.newswrapper-v2 {
+  --accent: #6b3fa0;        /* borders, buttons */
+  --accent-dark: #55307f;   /* button hover */
+  --accent-light: #f1ebfa;  /* webinar/callout background */
   max-width: 75em;
   line-height: 1.55;
 }
-.newswrapper-68e-Feb7-2025 h3 {
+.newswrapper-v2 h3 {
   font-size: 150%;
   margin: 2em 0 0.6em;
 }
-.newswrapper-68e-Feb7-2025 h3:first-child { margin-top: 0.5em; }
+.newswrapper-v2 h3:first-child { margin-top: 0.5em; }
 
 /* card = image + text box */
-.newswrapper-68e-Feb7-2025 .container {
+.newswrapper-v2 .container {
   display: flex;
   align-items: flex-start;
   gap: 1em;
   margin-bottom: 1.5em;
 }
-.newswrapper-68e-Feb7-2025 .container > img {
+.newswrapper-v2 .container > img {
   width: 11em;
   height: auto;
   flex-shrink: 0;
@@ -31,79 +35,77 @@ category: [HelminthDB]
   position: sticky;           /* image follows you down long cards */
   top: 1em;
 }
-.newswrapper-68e-Feb7-2025 .text {
+.newswrapper-v2 .text {
   flex: 1;
   min-width: 0;
   padding: 1.2em 1.6em;
   background: #fafafa;
   border: 1px solid #e6e6e6;
-  border-left: 4px solid #6b3fa0;   /* HelminthDB purple */
+  border-left: 4px solid var(--accent);
   border-radius: 0.3em;
 }
-.newswrapper-68e-Feb7-2025 .title {
+.newswrapper-v2 .title {
   font-size: 1.3em;
   font-weight: 700;
   margin: 0 0 0.6em;
 }
-.newswrapper-68e-Feb7-2025 .text p:last-child,
-.newswrapper-68e-Feb7-2025 .text ul:last-child { margin-bottom: 0; }
+.newswrapper-v2 .text p:last-child,
+.newswrapper-v2 .text ul:last-child { margin-bottom: 0; }
 
 /* webinar callout */
-.newswrapper-68e-Feb7-2025 .callout {
+.newswrapper-v2 .callout {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.8em;
-  background: #f1ebfa;
+  background: var(--accent-light);
   border-radius: 0.3em;
   padding: 0.9em 1.1em;
   margin: 1.1em 0;
 }
-.newswrapper-68e-Feb7-2025 .callout .when { font-size: 0.95em; }
-.newswrapper-68e-Feb7-2025 .callout .when b { display: block; font-size: 1.05em; }
-.newswrapper-68e-Feb7-2025 .button {
+.newswrapper-v2 .callout .when { font-size: 0.95em; }
+.newswrapper-v2 .callout .when b { display: block; font-size: 1.05em; }
+.newswrapper-v2 .button {
   display: inline-block;
   padding: 0.5em 1.2em;
   border-radius: 0.3em;
-  background: #6b3fa0;
+  background: var(--accent);
   color: #fff !important;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
 }
-.newswrapper-68e-Feb7-2025 .button:hover { background: #55307f; }
+.newswrapper-v2 .button:hover { background: var(--accent-dark); }
 
 /* data lists */
-.newswrapper-68e-Feb7-2025 .db {
+.newswrapper-v2 .db {
   font-weight: 700;
   margin: 1.2em 0 0.3em;
 }
-.newswrapper-68e-Feb7-2025 .db:first-of-type { margin-top: 0; }
-.newswrapper-68e-Feb7-2025 .subhead {
+.newswrapper-v2 .subhead {
   font-size: 1.1em;
   font-weight: 700;
   margin: 1.6em 0 0.4em;
   padding-bottom: 0.2em;
   border-bottom: 1px solid #e6e6e6;
 }
-.newswrapper-68e-Feb7-2025 .subhead:first-of-type { margin-top: 0; }
-.newswrapper-68e-Feb7-2025 ul { margin-top: 0.2em; }
-.newswrapper-68e-Feb7-2025 ul.cols {
+.newswrapper-v2 ul { margin-top: 0.2em; }
+.newswrapper-v2 ul.cols {
   columns: 2 20em;
   column-gap: 2.5em;
 }
-.newswrapper-68e-Feb7-2025 ul.cols li { break-inside: avoid; }
+.newswrapper-v2 ul.cols li { break-inside: avoid; }
 
 /* workshop map */
-.newswrapper-68e-Feb7-2025 figure { margin: 1.2em 0 0; }
-.newswrapper-68e-Feb7-2025 figure img {
+.newswrapper-v2 figure { margin: 1.2em 0 0; }
+.newswrapper-v2 figure img {
   width: 100%;
   height: auto;
   border: 1px solid #ddd;
   border-radius: 0.3em;
 }
-.newswrapper-68e-Feb7-2025 figcaption {
+.newswrapper-v2 figcaption {
   font-size: 0.85em;
   color: #666;
   font-style: italic;
@@ -111,8 +113,8 @@ category: [HelminthDB]
 }
 
 @media only screen and (max-width: 800px) {
-  .newswrapper-68e-Feb7-2025 .container { flex-direction: column; }
-  .newswrapper-68e-Feb7-2025 .container > img {
+  .newswrapper-v2 .container { flex-direction: column; }
+  .newswrapper-v2 .container > img {
     position: static;
     width: 100%;
     max-height: 9em;
@@ -123,7 +125,7 @@ category: [HelminthDB]
 
 <!-- ================================================= -->
 
-<div class="newswrapper-68e-Feb7-2025">
+<div class="newswrapper-v2">
 
 <h3>Major Updates</h3>
 
@@ -185,6 +187,4 @@ category: [HelminthDB]
 
 <!-- ================ -->
 
-<!-- ================ -->
-
-</div>  <!-- .newswrapper-68e-Feb7-2025 -->
+</div>  <!-- .newswrapper-v2 -->
