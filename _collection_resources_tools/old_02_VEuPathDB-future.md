@@ -6,7 +6,7 @@ listIconKey: leaf
 tags: [tutorial]
 title: Sustainability and Future Directions
 permalink: '#future'
-exclude: [ClinEpiDB, dataExplorer, OrthoMCL, VEuPathDB]
+exclude: [ClinEpiDB, dataExplorer, OrthoMCL, VEuPathDB, AmoebaDB,CryptoDB,FungiDB,GiardiaDB,HostDB,MicrosporidiaDB,PiroplasmaDB,PlasmoDB,HelminthDB,ToxoDB,TrichDB,TriTrypDB,VectorBase]
 ---
 <style>
 
